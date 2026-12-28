@@ -12,6 +12,9 @@
 
 # 🎨 BTK Articulate Storyline 360 Lab: "Dijital Öğretim Mimarlığı"
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 > **"Slayt çevirmek sunumdur; karar verdirmek eğitimdir. Bizler sunum hazırlayan ofis çalışanları değil, zihinlerdeki nöronları ateşleyen dijital mimarlarız."**
 
 ---
